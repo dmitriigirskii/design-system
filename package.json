@@ -12,5 +12,11 @@
   "type": "commonjs",
   "publishConfig": {
     "access": "public"
+  },
+  "files": [
+    "collections"
+  ],
+  "exports": {
+    "./collections/*": "./collections/*"
   }
 }
