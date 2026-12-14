@@ -14,9 +14,11 @@
     "access": "public"
   },
   "files": [
-    "collections"
+    "collections",
+    "icons"
   ],
   "exports": {
-    "./collections/*": "./collections/*"
+    "./collections/*": "./collections/*",
+    "./icons/*": "./icons/*"
   }
 }
