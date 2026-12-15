@@ -1,0 +1,32 @@
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-3, 24px);
+    color: var(--calcite, #dcdcdc);
+    font-size: var(--x-small, 14px);
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: -0.5px;
+    white-space: nowrap;
+}
+
+.item,
+.dropdownItem {
+    display: flex;
+    flex: 0 0 auto;
+    justify-content: center;
+}
+
+.item {
+    align-items: flex-start;
+}
+
+.dropdownItem {
+    align-items: flex-end;
+    gap: var(--spacing-0-5, 4px);
+}
+
+.dropdownIcon {
+    flex: 0 0 24px;
+}
