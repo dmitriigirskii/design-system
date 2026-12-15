@@ -5,7 +5,6 @@ export default function VerifiedUserIcon({ width = 24, height = 24, color = "#E3
             width={width}
             height={height}
             viewBox="0 0 16 19.7525"
-            preserveAspectRatio="none"
             fill="none"
             {...props}
         >

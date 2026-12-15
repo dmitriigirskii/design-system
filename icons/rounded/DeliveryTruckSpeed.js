@@ -5,7 +5,6 @@ export default function DeliveryTruckSpeedIcon({ width = 24, height = 24, color 
             width={width}
             height={height}
             viewBox="0 0 22.1203 16.0001"
-            preserveAspectRatio="none"
             fill="none"
             {...props}
         >

@@ -5,7 +5,6 @@ export default function KeyboardArrowDownIcon({ width = 24, height = 24, color =
             width={width}
             height={height}
             viewBox="0 0 11.1403 6.56125"
-            preserveAspectRatio="none"
             fill="none"
             {...props}
         >
