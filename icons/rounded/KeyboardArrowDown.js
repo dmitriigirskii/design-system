@@ -4,7 +4,7 @@ export default function KeyboardArrowDownIcon({ width = 24, height = 24, color =
             xmlns="http://www.w3.org/2000/svg"
             width={width}
             height={height}
-            viewBox="0 0 11.1403 6.56125"
+            viewBox={`0 0 ${width} ${height}`}
             fill="none"
             {...props}
         >

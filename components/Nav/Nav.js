@@ -24,7 +24,7 @@ export default function Nav({
             {items.map(({ key, label, hasDropdown }) => (
                 <div className={hasDropdown ? styles.dropdownItem : styles.item} key={key}>
                     <span>{label}</span>
-                    {hasDropdown && <KeyboardArrowDownIcon className={styles.dropdownIcon} />}
+                    {hasDropdown && <KeyboardArrowDownIcon width={16} height={16} className={styles.dropdownIcon} />}
                 </div>
             ))}
         </nav>

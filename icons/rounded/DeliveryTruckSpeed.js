@@ -4,7 +4,7 @@ export default function DeliveryTruckSpeedIcon({ width = 24, height = 24, color 
             xmlns="http://www.w3.org/2000/svg"
             width={width}
             height={height}
-            viewBox="0 0 22.1203 16.0001"
+            viewBox={`0 0 ${width} ${height}`}
             fill="none"
             {...props}
         >

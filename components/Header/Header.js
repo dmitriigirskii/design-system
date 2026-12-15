@@ -11,10 +11,10 @@ export default function Header({ className = "" }) {
         <header className={`${styles.header} ${className}`.trim()}>
             <div className={styles.topLineWrapper}>
                 <TopLine
-                    locationIcon={<LocationOnIcon />}
-                    deliveryIcon={<DeliveryTruckSpeedIcon />}
-                    returnIcon={<RestartAltIcon />}
-                    gearIcon={<VerifiedUserIcon />}
+                    locationIcon={<LocationOnIcon width={20} height={20} />}
+                    deliveryIcon={<DeliveryTruckSpeedIcon width={20} height={20}  />}
+                    returnIcon={<RestartAltIcon width={20} height={20}  />}
+                    gearIcon={<VerifiedUserIcon width={20} height={20}  />}
                 />
             </div>
             <div className={styles.navigationWrapper}>
