@@ -1,204 +1,25 @@
 .header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
     width: 100%;
-    color: var(--obsidian, #000);
 }
 
-.header *,
-.header *::before,
-.header *::after {
-    box-sizing: border-box;
-}
-
-.topBar,
-.navigationBar {
+.topLineWrapper,
+.navigationWrapper {
     display: flex;
-    justify-content: center;
+    flex-direction: column;
+    align-items: center;
     width: 100%;
-    background: var(--branding-secondary, #ebbab7);
+    background: var(--obsidian, #000000);
 }
 
-.topBar {
-    min-height: 44px;
-    padding: 0 var(--spacing-2, 16px);
-}
-
-.container {
-    width: 100%;
-    max-width: var(--breakpoints-xl, 1276px);
-}
-
-.topBarContent {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.75fr) minmax(0, 0.75fr);
-    align-items: center;
-    column-gap: var(--spacing-2, 16px);
-}
-
-.address {
-    display: flex;
-    align-items: center;
-    min-width: 0;
-    gap: var(--spacing-1, 8px);
-    font-size: var(--xx-small, 12px);
-    font-style: normal;
-    line-height: 1;
-    white-space: nowrap;
-}
-
-.venue,
-.streetAddress {
-    overflow: hidden;
-    text-overflow: ellipsis;
-}
-
-.venue {
-    flex: 0 0 auto;
-}
-
-.streetAddress {
-    min-width: 0;
-}
-
-.addressDivider {
-    align-self: stretch;
-    width: 1px;
-    background: var(--branding-primary, #f7e7d6);
-}
-
-.promises {
-    display: flex;
+.topLineWrapper {
     justify-content: center;
-    align-items: center;
-    gap: var(--spacing-4, 32px);
-    padding: 0;
-    margin: 0;
-    list-style: none;
-    font-size: var(--xx-small, 12px);
-    line-height: 1;
-    white-space: nowrap;
+    height: 44px;
+    padding-inline: var(--spacing-2, 16px);
 }
 
-.phone {
-    justify-self: end;
-    padding: 0;
-    color: inherit;
-    font-size: var(--xx-small, 12px);
-    line-height: 1;
-    text-decoration: none;
-    white-space: nowrap;
-}
-
-.navigationBar {
-    padding: var(--spacing-1, 8px) var(--spacing-2, 16px);
-}
-
-.navigationContent {
-    display: flex;
-    align-items: center;
-    gap: var(--spacing-4, 32px);
-}
-
-.brand {
-    display: inline-flex;
-    flex: 0 0 auto;
-    align-items: center;
-    gap: var(--spacing-2, 16px);
-    color: inherit;
-    text-decoration: none;
-    white-space: nowrap;
-}
-
-.brandName {
-    max-width: 120px;
-    font-size: 16px;
-    font-weight: 700;
-    line-height: 16px;
-}
-
-.brandDivider {
-    align-self: stretch;
-    width: 1px;
-    background: var(--branding-primary, #f7e7d6);
-}
-
-.brandDescriptor {
-    font-size: var(--x-small, 14px);
-    font-weight: 700;
-    line-height: 14px;
-}
-
-.navigation {
-    display: flex;
-    flex: 1 1 auto;
-    align-items: center;
-    justify-content: center;
-    min-width: 0;
-    gap: var(--spacing-3, 24px);
-}
-
-.navigationLink {
-    flex: 0 0 auto;
-    color: inherit;
-    font-size: var(--x-small, 14px);
-    line-height: 1;
-    text-decoration: none;
-    white-space: nowrap;
-}
-
-.phone:focus-visible,
-.brand:focus-visible,
-.navigationLink:focus-visible {
-    outline: 2px solid currentColor;
-    outline-offset: 3px;
-}
-
-@media (max-width: 900px) {
-    .topBarContent {
-        grid-template-columns: minmax(0, 1fr) auto;
-        row-gap: var(--spacing-1, 8px);
-        padding: var(--spacing-1, 8px) 0;
-    }
-
-    .promises {
-        grid-column: 1 / -1;
-        grid-row: 2;
-        flex-wrap: wrap;
-        gap: var(--spacing-1, 8px) var(--spacing-4, 32px);
-    }
-
-    .navigationContent {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: var(--spacing-2, 16px) var(--spacing-4, 32px);
-    }
-
-    .navigation {
-        flex-wrap: wrap;
-        gap: var(--spacing-2, 16px);
-    }
-}
-
-@media (max-width: 560px) {
-    .address {
-        flex-wrap: wrap;
-        gap: var(--spacing-0-5, 4px) var(--spacing-1, 8px);
-    }
-
-    .streetAddress,
-    .addressDivider {
-        display: none;
-    }
-
-    .promises {
-        justify-content: flex-start;
-        white-space: normal;
-    }
-
-    .navigationContent {
-        justify-content: flex-start;
-    }
-
-    .navigation {
-        justify-content: flex-start;
-    }
+.navigationWrapper {
+    padding: 10px var(--spacing-2, 16px);
 }
