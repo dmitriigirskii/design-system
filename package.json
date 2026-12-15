@@ -14,10 +14,12 @@
     "access": "public"
   },
   "files": [
+    "components",
     "collections",
     "icons"
   ],
   "exports": {
+    "./components/*": "./components/*",
     "./collections/*": "./collections/*",
     "./icons/*": "./icons/*"
   }
