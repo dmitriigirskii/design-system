@@ -1,6 +1,6 @@
 
 import styles from "./TopLine.module.css";
-import CallIcon from "@/icons/rounded/Call";
+import CallIcon from "../../icons/rounded/Call";
 
 const defaultIcon = <CallIcon width={20} height={20} color="var(--calcite, #dcdcdc)" />;
 
