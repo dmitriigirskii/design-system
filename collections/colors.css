@@ -1,8 +1,108 @@
 :root {
-    --breakpoint-xs: 480px;
-    --breakpoint-sm: 640px;
-    --breakpoint-md: 768px;
-    --breakpoint-lg: 1024px;
-    --breakpoint-xl: 1280px;
-    --breakpoint-2xl: 1536px;
+    --quartz: rgba(0, 0, 0, 0.1);
+    --magnetite: rgba(0, 0, 0, 0.25);
+    --hematite: rgba(0, 0, 0, 0.5);
+    --basalt: rgba(0, 0, 0, 0.85);
+    --obsidian: #000000;
+    --calcite: #DCDCDC;
+
+    --ruby-100: #FCE9E9;
+    --ruby-200: #F7C7C7;
+    --ruby-300: #F09090;
+    --ruby-400: #E85858;
+    --ruby-500: #E02020;
+    --ruby-600: #BE1B1B;
+    --ruby-700: #9D1616;
+    --ruby-800: #7B1212;
+    --ruby-900: #5A0D0D;
+
+    --amber-100: #FFF0E6;
+    --amber-200: #FED8BF;
+    --amber-300: #FDB280;
+    --amber-400: #FB8B40;
+    --amber-500: #FA6400;
+    --amber-600: #D55500;
+    --amber-700: #AF4600;
+    --amber-800: #8A3700;
+    --amber-900: #642800;
+
+    --citrine-100: #FEF8E6;
+    --citrine-200: #FDEDBF;
+    --citrine-300: #FBDA80;
+    --citrine-400: #F9C840;
+    --citrine-500: #F7B500;
+    --citrine-600: #D29A00;
+    --citrine-700: #AD7F00;
+    --citrine-800: #886400;
+    --citrine-900: #634800;
+
+    --emerald-100: #F0FBE6;
+    --emerald-200: #DBF4BF;
+    --emerald-300: #B6EA80;
+    --emerald-400: #92DF40;
+    --emerald-500: #6DD400;
+    --emerald-600: #5DB400;
+    --emerald-700: #4C9400;
+    --emerald-800: #3C7500;
+    --emerald-900: #2C5500;
+
+    --amazonite-100: #ECFBF8;
+    --amazonite-200: #D0F5ED;
+    --amazonite-300: #A2EBDB;
+    --amazonite-400: #73E1C8;
+    --amazonite-500: #44D7B6;
+    --amazonite-600: #3AB79B;
+    --amazonite-700: #30977F;
+    --amazonite-800: #257664;
+    --amazonite-900: #1B5649;
+
+    --apatite-100: #EBF9FF;
+    --apatite-200: #CCF1FF;
+    --apatite-300: #99E2FF;
+    --apatite-400: #65D4FF;
+    --apatite-500: #32C5FF;
+    --apatite-600: #2BA7D9;
+    --apatite-700: #238AB3;
+    --apatite-800: #1C6C8C;
+    --apatite-900: #144F66;
+
+    --sapphire-100: #E6F4FF;
+    --sapphire-200: #BFE4FF;
+    --sapphire-300: #80C8FF;
+    --sapphire-400: #40ADFF;
+    --sapphire-500: #0091FF;
+    --sapphire-600: #007BD9;
+    --sapphire-700: #0066B3;
+    --sapphire-800: #00508C;
+    --sapphire-900: #003A66;
+
+    --iolite-100: #EFEBFF;
+    --iolite-200: #D8CDFF;
+    --iolite-300: #B19BFF;
+    --iolite-400: #8968FF;
+    --iolite-500: #6236FF;
+    --iolite-600: #532ED9;
+    --iolite-700: #4526B3;
+    --iolite-800: #361E8C;
+    --iolite-900: #271666;
+
+    --amethyst-100: #F8E9FC;
+    --amethyst-200: #EDC7F7;
+    --amethyst-300: #DB90F0;
+    --amethyst-400: #C858E8;
+    --amethyst-500: #B620E0;
+    --amethyst-600: #9B1BBE;
+    --amethyst-700: #7F169D;
+    --amethyst-800: #64127B;
+    --amethyst-900: #490D5A;
+
+    --graphite-100: #F0F1F2;
+    --graphite-200: #DBDCDD;
+    --graphite-300: #B6B9BC;
+    --graphite-400: #92959A;
+    --graphite-500: #6D7278;
+    --graphite-600: #5D6166;
+    --graphite-700: #4C5054;
+    --graphite-800: #3C3F42;
+    --graphite-900: #2C2E30;
 }
