@@ -1,0 +1,30 @@
+[data-theme="light"] {
+    color-scheme: light;
+
+    --border-color: var(--quartz);
+    --background: var(--obsidian);
+    --foreground: var(--calcite);
+
+    --text-primary: var(--obsidian);
+    --text-secondary: var(--graphite-500);
+    --text-brand: var(--obsidian);
+    --text-invert: var(--calcite);
+
+    body {
+        background: var(--calcite);
+        color: var(--obsidian);
+    }
+
+    .icon--logo {
+        background-image: url(/icon-black.svg)
+    }
+    .icon--logo-invert {
+        background-image: url(/icon-white.svg)
+    }
+    .icon--linkedin {
+        background-image: url(/images/linkedin-logo-black.svg)
+    }
+    .icon--threads {
+        background-image: url(/images/threads-logo-black.svg);
+    }
+}
